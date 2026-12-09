@@ -1,5 +1,6 @@
 # Global-Farmers-Nelmark-E
 This Global Hub is for the acknowledgement of Bringing Countries and Communities together within one Accord, using Strategic Methods that are profitable for both sides of the fence, Investment and Development with even also Growing Workforce and workflow Increase within all aspects involved. 
+
 NELMARK ENTERPRISES
 
 GLOBAL TT HUB DEVELOPMENT DIVISION
@@ -101,3 +102,15 @@ ONE NATION • ONE HERITAGE • ONE GLOBAL FUTURE
 Historical knowledge is our foundation. Cultural preservation is our responsibility. Global discovery is our mission.
 
 PROGRAMME STATUS: HISTORICAL RESEARCH & DEVELOPMENT INITIATIVE
+
+---
+
+## NEL-002 Phase 2 Integration Pack
+
+A safe, integration-ready overlay for the existing Nelmark Global TT Hub portal. This scaffold includes a static dashboard at `frontend/index.html`, a PostgreSQL schema at `backend/database/schema.sql`, and setup/import notes in `docs/INTEGRATION_GUIDE.md`.
+
+This is not a live financial connection or deployed portal. It does not authenticate to Binance, Trendo, a card issuer, or Google Wallet. No credentials, card numbers, CVVs, API secrets, seed phrases, or private keys belong in this package. Do not publish a live API until authentication, authorization, rate limiting, input validation, HTTPS, secret management, backups, and an independent security review are in place.
+
+All platform balances begin as **Not connected**; no balance is invented. The Trendo screenshot is represented only as an unverified reported trade P/L of **USD 54.30**, not as a deposit, withdrawal, or withdrawable cash balance. TTD equivalents remain unavailable until a dated, sourced FX rate is entered and verified.
+
+See [the integration guide](docs/INTEGRATION_GUIDE.md) before applying the schema or importing data.

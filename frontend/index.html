@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NEL-002 Phase 2 safe integration scaffold status dashboard">
+  <title>NEL-002 | Global TT Hub</title>
+  <style>
+    :root { color-scheme: light; --ink:#17352c; --muted:#60736c; --paper:#f5f8f4; --card:#fff; --line:#dce7df; --green:#176b4a; --amber:#875b08; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { background:#17352c; color:#fff; padding:1.5rem max(1.25rem,calc((100vw - 1060px)/2)); }
+    header p { margin:.25rem 0 0; color:#d5e7db; }
+    main { max-width:1060px; margin:2rem auto; padding:0 1.25rem; }
+    h1 { font-size:clamp(1.5rem,4vw,2.2rem); margin:0; }
+    h2 { font-size:1.1rem; margin-top:0; }
+    .notice { border-left:5px solid #d5a333; background:#fff8e6; padding:1rem 1.2rem; border-radius:.35rem; margin-bottom:1.25rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:.7rem; padding:1.25rem; box-shadow:0 2px 8px #17352c0a; }
+    .amount { font-size:1.8rem; font-weight:700; margin:.4rem 0; }
+    .label { color:var(--muted); font-size:.92rem; }
+    .status { display:inline-block; padding:.2rem .65rem; border-radius:999px; background:#edf2ef; font-size:.85rem; font-weight:650; }
+    .status.pending { background:#fff2d6; color:var(--amber); }
+    .positive { color:var(--green); }
+    footer { max-width:1060px; margin:1.5rem auto 3rem; padding:0 1.25rem; color:var(--muted); font-size:.9rem; }
+    a { color:var(--green); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Global Farmers · NEL-002 Phase 2</h1>
+    <p>Global TT Hub integration overlay · USD primary · TTD secondary</p>
+  </header>
+  <main>
+    <section class="notice" role="note" aria-label="Scaffold notice">
+      <strong>Integration scaffold only.</strong> This static demo is not a deployed portal and has no live financial connections. Values below are not verified account balances.
+    </section>
+    <section class="grid" aria-label="Financial overview">
+      <article class="card">
+        <h2>USD · Primary view</h2>
+        <p class="amount">Not connected</p>
+        <span class="status">No verified balance</span>
+        <p class="label">No platform account data has been imported.</p>
+      </article>
+      <article class="card">
+        <h2>TTD · Secondary view</h2>
+        <p class="amount">Unavailable</p>
+        <span class="status pending">FX rate required</span>
+        <p class="label">A dated, sourced USD/TTD rate is required before calculating an equivalent.</p>
+      </article>
+      <article class="card">
+        <h2>Reported trade P/L</h2>
+        <p class="amount positive">USD 54.30</p>
+        <span class="status pending">Unverified report</span>
+        <p class="label">Reported from a screenshot; not a deposit, withdrawal, verified balance, or withdrawable cash.</p>
+      </article>
+    </section>
+    <section class="card" style="margin-top:1rem">
+      <h2>Connection status</h2>
+      <p><span class="status">Not connected</span> Binance · Trendo · card issuer · Google Wallet</p>
+      <p class="label">No authentication or external API calls are implemented. Never add credentials, card numbers, CVVs, API secrets, seed phrases, or private keys to this package.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Before any live API is published, implement and independently review authentication, authorization, rate limiting, input validation, HTTPS, secret management, and backups. See <a href="../docs/INTEGRATION_GUIDE.md">the integration guide</a>.</p>
+  </footer>
+</body>
+</html>
